@@ -84,6 +84,7 @@
            <th>Director</th>
            <th>Ticket Price</th>
            <th>Release Date</th>
+           <th>Actions</th>
            
        </tr>
        <c:forEach var="mov" items="${movies}">
